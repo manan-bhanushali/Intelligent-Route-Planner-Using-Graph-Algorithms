@@ -1,0 +1,27 @@
+# Virtual Environment
+
+venv/
+
+# Python Cache
+
+**pycache**/
+*.py[cod]
+
+# Streamlit
+
+.streamlit/
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Generated Files
+
+outputs/
+*.log
